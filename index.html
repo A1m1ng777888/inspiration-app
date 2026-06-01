@@ -68,14 +68,14 @@ body{margin:0;padding:0;width:100%;height:100vh;height:100dvh;background:var(--b
 /* Search overlay */
 .search-ov{position:fixed;top:0;left:0;width:100%;height:100vh;height:100dvh;z-index:170;background:var(--bg-base);padding:0 16px 20px;display:flex;flex-direction:column;transform:translateY(-100%);transition:transform .35s cubic-bezier(.2,.8,.2,1);border-radius:0}
 .search-ov.on{transform:translateY(0)}
-.s-bar{display:flex;align-items:center;gap:8px;margin-bottom:14px;flex-shrink:0;padding-top:env(safe-area-inset-top, 20px)}
-.s-back{width:28px;height:28px;flex-shrink:0;display:flex;align-items:center;justify-content:center;color:var(--t2);cursor:pointer;border-radius:var(--r-f);transition:background .2s}
+.s-bar{display:flex;align-items:center;gap:10px;margin-bottom:14px;flex-shrink:0;padding-top:env(safe-area-inset-top, 20px);padding-right:0}
+.s-back{width:32px;height:32px;flex-shrink:0;display:flex;align-items:center;justify-content:center;color:var(--t2);cursor:pointer;border-radius:var(--r-f);transition:background .2s}
 .s-back:hover{background:var(--bg-hv)}
-.s-back svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2}
-.s-input{flex:1;min-width:0;padding:8px 12px;background:var(--bg-el);border:1px solid var(--bd1);border-radius:var(--r-m);font-size:14px;color:var(--t1);font-family:var(--font);outline:none;transition:border-color .2s}
+.s-back svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2}
+.s-input{flex:1;min-width:0;padding:9px 12px;background:var(--bg-el);border:1px solid var(--bd1);border-radius:var(--r-m);font-size:15px;color:var(--t1);font-family:var(--font);outline:none;transition:border-color .2s}
 .s-input:focus{border-color:var(--bd2)}
 .s-input::placeholder{color:var(--t3)}
-.s-cancel{font-size:13px;color:var(--t2);cursor:pointer;white-space:nowrap;flex-shrink:0;padding:4px 2px}
+.s-cancel{font-size:14px;font-weight:500;color:var(--t2);cursor:pointer;white-space:nowrap;flex-shrink:0;padding:6px 4px;min-width:36px;text-align:center}
 .s-results{flex:1;overflow-y:auto;scrollbar-width:none}
 .s-results::-webkit-scrollbar{display:none}
 .s-empty{display:flex;flex-direction:column;align-items:center;justify-content:center;height:100%;gap:8px;color:var(--t3);font-size:13px}
